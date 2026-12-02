@@ -19,6 +19,14 @@ See the [Phoenix V9 README](phoenix_v6/README.md) for dependency installation, l
 
 The dashboard graphic previously shown here was a design preview with illustrative values, not a screenshot from the running Flask application. It has been removed from the screenshot gallery. A live application screenshot will be added only after the app is launched and its pages are verified against the local database.
 
+## Browser screenshots
+
+The following captures show the Flask-based Phoenix V6 capstone login screen and teacher dashboard rendered from the actual application in a temporary CI environment. They belong to this repository's older Flask capstone and are separate from the newer Next.js project in the `PROJECT-PHOENIX` repository.
+
+![Phoenix V6 login](docs/screenshots/01-phoenix-v6-login.png)
+
+![Phoenix V6 teacher dashboard](docs/screenshots/02-phoenix-v6-teacher-dashboard.png)
+
 ## Repository layout
 
 ```text
