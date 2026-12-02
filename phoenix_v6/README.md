@@ -26,9 +26,13 @@ Demo accounts listed by the project:
 - Student: `student@phoenix.local` / `student123`
 - Teacher: `teacher@phoenix.local` / `teacher123`
 
-## Screenshot status
+## Browser screenshots
 
-The teacher analytics graphic previously shown in the repository root was an illustrative design preview, not a live screenshot from a running SQLite session. It has been removed from the screenshot gallery. Capture the dashboard after starting the app and confirming the seeded database loads.
+These images are real Chromium captures from the Flask V6 application using its local SQLite demo data.
+
+![Phoenix V6 login](../docs/screenshots/01-phoenix-v6-login.png)
+
+![Phoenix V6 teacher dashboard](../docs/screenshots/02-phoenix-v6-teacher-dashboard.png)
 
 ## Product rule
 
