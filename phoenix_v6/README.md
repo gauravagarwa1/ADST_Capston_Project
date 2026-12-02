@@ -13,6 +13,12 @@ A local Flask + SQLite prototype for Project Phoenix: student project management
 - Settings and Help pages are functional.
 - Responsive UI, hover states, transitions and reduced-motion friendly progressive reveal.
 
+## Dashboard preview
+
+![Project Phoenix teacher analytics dashboard preview](../docs/screenshots/01-teacher-analytics-preview.jpg)
+
+This is a static visual preview of the teacher analytics dashboard structure, not a screenshot of a live database session. The displayed figures are illustrative and should not be interpreted as actual student or project records.
+
 ## Run
 ```bash
 pip install -r requirements.txt
